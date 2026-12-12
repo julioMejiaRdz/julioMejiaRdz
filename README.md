@@ -16,7 +16,7 @@ Full-stack developer building **web, mobile and desktop software**, with a soft 
 **What I work on**
 
 - **Real-time data pipelines** — streaming live data from devices to dashboards with MQTT, Redis Pub/Sub and WebSockets / Socket.IO.
-- **Industrial IoT** — integrating PLC telemetry into web platforms, with Python workers processing the data stream 24/7 in production.
+- **Industrial IoT** — integrating PLC telemetry into web platforms, with workers processing the data stream 24/7 in production.
 - **Enterprise platforms** — Node.js/TypeScript backends, secure APIs and admin panels, including silo multi-tenant deployments (an isolated instance and database per country behind an NGINX reverse proxy).
 - **Mobile & desktop** — Android apps in Kotlin + Jetpack Compose with offline-first sync, and Electron desktop apps.
 
@@ -34,7 +34,7 @@ Desarrollador full-stack enfocado en **software web, móvil y de escritorio**, c
 **En qué trabajo**
 
 - **Pipelines de datos en tiempo real** — transmisión de datos en vivo desde dispositivos hasta dashboards con MQTT, Redis Pub/Sub y WebSockets / Socket.IO.
-- **IoT industrial** — integración de telemetría de PLCs en plataformas web, con workers en Python procesando el flujo de datos 24/7 en producción.
+- **IoT industrial** — integración de telemetría de PLCs en plataformas web, con workers procesando el flujo de datos 24/7 en producción.
 - **Plataformas empresariales** — backends en Node.js/TypeScript, APIs seguras y paneles de administración, incluyendo despliegues multi-tenant tipo silo (una instancia y base de datos aislada por país tras un proxy inverso NGINX).
 - **Móvil y escritorio** — apps Android en Kotlin + Jetpack Compose con sincronización offline-first, y apps de escritorio con Electron.
 
