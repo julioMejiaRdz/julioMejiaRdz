@@ -80,8 +80,8 @@ Trabajo bajo metodologías **ágiles** y me siento cómodo tanto liderando un pr
 </p>
 
 <p align="center">
-  <a href="mailto:julayrodriguez5022001@gmail.com"><img src="https://img.shields.io/badge/Email%20me-151820?style=for-the-badge&logo=gmail&logoColor=E2728E" alt="Email me"/></a>
-  <a href="https://www.linkedin.com/in/julio-mejia-51287733a"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-151820?style=for-the-badge&logo=linkedin&logoColor=E2728E" alt="Connect on LinkedIn"/></a>
+  <a href="mailto:julayrodriguez5022001@gmail.com"><img src="https://img.shields.io/badge/@-Email%20me-151820?style=for-the-badge&labelColor=E2728E" alt="Email me"/></a>
+  <a href="https://www.linkedin.com/in/julio-mejia-51287733a"><img src="https://img.shields.io/badge/%E2%86%97-Connect%20on%20LinkedIn-151820?style=for-the-badge&labelColor=E2728E" alt="Connect on LinkedIn"/></a>
 </p>
 
 <p align="center">
